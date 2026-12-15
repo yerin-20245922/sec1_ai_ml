@@ -87,31 +87,76 @@ def extract_3d_keypoints(video_path, dir_path =RAW_KEYPOINT_DIR, name ="Data"):
     np.savez(out_path, data=df.to_numpy())
     print(f"📌 Saved 3D keypoints → {out_path}")
 
+# def main():
+#     url_list=["https://www.youtube.com/shorts/P-B6ZafVbEk?feature=share"]
+#     for url in url_list:
+#         video_path, name = download_youtube(url)
+#         extract_3d_keypoints(video_path, RAW_KEYPOINT_DIR, name)
+#         # Optional : Diverse Types of Data
+
+# if __name__ == "__main__":
+#     main()
+
 def main():
-    # url_list=["https://youtube.com/shorts/fNvA0dU5fZM?si=FFBbj_IprAQ4S_fs",
-    # "https://youtube.com/shorts/rCECyHdKGnA?si=CQ_qbTmh2p0k3oJ3",
-    # "https://youtube.com/shorts/GX6Tl9KtQgE?si=hNApdx7ZNOY_U0su",
-    # 'https://youtube.com/shorts/Xuzazm0VAik?si=2ugZmNk6XtKHCkxe',
-    # "https://youtube.com/shorts/Z5IKezdRTKU?si=n7hRZHvkP2Z809hy",
-    # "https://youtube.com/shorts/-XgnHvuScP8?si=yxnOz7JfpsjHnv7q"]
-    # url_list = ["https://youtube.com/shorts/vl8sBA0oIYU?si=4qZn3gt-5u2hs2YY",
-    #             "https://youtube.com/shorts/xXNFSn_GU7Y?si=xh9T-XFXJxbsSA5I",
-    #             "https://youtube.com/shorts/cakv_6_PTBA?si=gqxtP8QKsfpJGsoY",
-    #             "https://youtube.com/shorts/N62KmR7zN0A?si=vstkCnOmTsC60D1x",
-    #             "https://youtube.com/shorts/3tvVRaFbKKE?si=afZR4ymGQJWGhvRQ"
-    #             ]
-    #url_list=["https://youtube.com/shorts/ogufY7Ak7dU?si=QnjmZOwAR0nAhRn-"]
-    # url_list=["https://youtube.com/shorts/-5LhNSMBrEs?si=2QPPzJ2rRr5jDduz",
-    #           "https://youtube.com/shorts/bT2iY8IjEU0?si=oeAC9nITvjEihN4N",
-    #           "https://youtube.com/shorts/pILmKQe5V94?si=NxizuiMq1_wAk0oW"]
-    # url_list=["https://youtube.com/shorts/636IhyuvN-4?si=mbA9cwv1UcDXlG-_",
-    #           "https://youtube.com/shorts/4Ntle88WdKU?si=CaS2ZVKJzPsHAEHr",
-    #           "https://youtube.com/shorts/p8eMhRdeX4g?si=Rn84gSdaR0aLualY",]
-    url_list=["https://www.youtube.com/shorts/P-B6ZafVbEk?feature=share"]
-    for url in url_list:
-        video_path, name = download_youtube(url)
-        extract_3d_keypoints(video_path, RAW_KEYPOINT_DIR, name)
-        # Optional : Diverse Types of Data
+    # 악기별로 유튜브 링크 또는 편집한 영상 파일 이름 입력
+    # 편집한 영상은 data/raw_videos 폴더에 넣어두기
+    videos = {
+        "guitar": ["Guitar_1.mp4",
+                   "Guitar_2.mp4",
+                   "Guitar_3.mp4",
+                   "Guitar_4.mp4"
+        ],
+        "violin": ["Violin_1.mp4",
+                   "Violin_2.mp4",
+                   "Violin_3.mp4",
+                   "Violin_4.mp4"
+        ],
+        "piano": [
+                "Piano_1.mp4",
+                "Piano_2.mp4",
+                "Piano_3.mp4"
+
+ 
+        ],
+    }
+
+    for label, sources in videos.items():
+        # 악기별 키포인트 저장 폴더
+        output_dir = os.path.join(RAW_KEYPOINT_DIR, label)
+        os.makedirs(output_dir, exist_ok=True)
+
+        for source in sources:
+            try:
+                if source.startswith(("https://", "http://")):
+                    # 링크: 다운로드한 영상 제목을 이름으로 사용
+                    video_path, name = download_youtube(source)
+                else:
+                    # 파일: 기존 파일 이름 그대로 사용
+                    video_path = os.path.join(RAW_VIDEO_DIR, source)
+                    name = os.path.splitext(
+                        os.path.basename(video_path)
+                    )[0]
+
+                if not os.path.isfile(video_path):
+                    raise FileNotFoundError(
+                        f"영상 파일이 없습니다: {video_path}"
+                    )
+
+                print(f"\n처리 중: {label} / {name}")
+
+                extract_3d_keypoints(
+                    video_path,
+                    output_dir,
+                    name
+                )
+
+            except Exception as error:
+                print(f"\n실패: {source}")
+                print(error)
+                continue
+
+    print("\n전체 처리 완료")
+
 
 if __name__ == "__main__":
     main()

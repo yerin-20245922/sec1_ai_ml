@@ -1,0 +1,614 @@
+[
+  {
+    "frame": 29,
+    "time_seconds": 0.9666666666666667,
+    "label": "guitar",
+    "confidence": 0.5483717322349548
+  },
+  {
+    "frame": 44,
+    "time_seconds": 1.4666666666666666,
+    "label": "guitar",
+    "confidence": 0.656225860118866
+  },
+  {
+    "frame": 59,
+    "time_seconds": 1.9666666666666666,
+    "label": "guitar",
+    "confidence": 0.8585745096206665
+  },
+  {
+    "frame": 74,
+    "time_seconds": 2.466666666666667,
+    "label": "guitar",
+    "confidence": 0.908130943775177
+  },
+  {
+    "frame": 89,
+    "time_seconds": 2.966666666666667,
+    "label": "guitar",
+    "confidence": 0.8158002495765686
+  },
+  {
+    "frame": 104,
+    "time_seconds": 3.466666666666667,
+    "label": "guitar",
+    "confidence": 0.7919897437095642
+  },
+  {
+    "frame": 119,
+    "time_seconds": 3.966666666666667,
+    "label": "guitar",
+    "confidence": 0.9008234739303589
+  },
+  {
+    "frame": 134,
+    "time_seconds": 4.466666666666667,
+    "label": "guitar",
+    "confidence": 0.8221920132637024
+  },
+  {
+    "frame": 149,
+    "time_seconds": 4.966666666666667,
+    "label": "guitar",
+    "confidence": 0.842627763748169
+  },
+  {
+    "frame": 164,
+    "time_seconds": 5.466666666666667,
+    "label": "guitar",
+    "confidence": 0.8274293541908264
+  },
+  {
+    "frame": 179,
+    "time_seconds": 5.966666666666667,
+    "label": "guitar",
+    "confidence": 0.8038928508758545
+  },
+  {
+    "frame": 194,
+    "time_seconds": 6.466666666666667,
+    "label": "guitar",
+    "confidence": 0.8442000150680542
+  },
+  {
+    "frame": 209,
+    "time_seconds": 6.966666666666667,
+    "label": "guitar",
+    "confidence": 0.7134761214256287
+  },
+  {
+    "frame": 224,
+    "time_seconds": 7.466666666666667,
+    "label": "guitar",
+    "confidence": 0.5107768177986145
+  },
+  {
+    "frame": 239,
+    "time_seconds": 7.966666666666667,
+    "label": "piano",
+    "confidence": 0.7821588516235352
+  },
+  {
+    "frame": 254,
+    "time_seconds": 8.466666666666667,
+    "label": "piano",
+    "confidence": 0.9199599623680115
+  },
+  {
+    "frame": 269,
+    "time_seconds": 8.966666666666667,
+    "label": "piano",
+    "confidence": 0.9552158117294312
+  },
+  {
+    "frame": 284,
+    "time_seconds": 9.466666666666667,
+    "label": "piano",
+    "confidence": 0.9401910305023193
+  },
+  {
+    "frame": 299,
+    "time_seconds": 9.966666666666667,
+    "label": "piano",
+    "confidence": 0.8204210996627808
+  },
+  {
+    "frame": 314,
+    "time_seconds": 10.466666666666667,
+    "label": "piano",
+    "confidence": 0.5479831695556641
+  },
+  {
+    "frame": 329,
+    "time_seconds": 10.966666666666667,
+    "label": "piano",
+    "confidence": 0.56646329164505
+  },
+  {
+    "frame": 344,
+    "time_seconds": 11.466666666666667,
+    "label": "piano",
+    "confidence": 0.7634057998657227
+  },
+  {
+    "frame": 359,
+    "time_seconds": 11.966666666666667,
+    "label": "guitar",
+    "confidence": 0.5049669742584229
+  },
+  {
+    "frame": 374,
+    "time_seconds": 12.466666666666667,
+    "label": "guitar",
+    "confidence": 0.7458981871604919
+  },
+  {
+    "frame": 389,
+    "time_seconds": 12.966666666666667,
+    "label": "guitar",
+    "confidence": 0.5840559005737305
+  },
+  {
+    "frame": 404,
+    "time_seconds": 13.466666666666667,
+    "label": "piano",
+    "confidence": 0.6294139623641968
+  },
+  {
+    "frame": 419,
+    "time_seconds": 13.966666666666667,
+    "label": "guitar",
+    "confidence": 0.8273040056228638
+  },
+  {
+    "frame": 434,
+    "time_seconds": 14.466666666666667,
+    "label": "guitar",
+    "confidence": 0.8502827286720276
+  },
+  {
+    "frame": 449,
+    "time_seconds": 14.966666666666667,
+    "label": "guitar",
+    "confidence": 0.7077738642692566
+  },
+  {
+    "frame": 464,
+    "time_seconds": 15.466666666666667,
+    "label": "piano",
+    "confidence": 0.6897169947624207
+  },
+  {
+    "frame": 479,
+    "time_seconds": 15.966666666666667,
+    "label": "piano",
+    "confidence": 0.5534020066261292
+  },
+  {
+    "frame": 494,
+    "time_seconds": 16.466666666666665,
+    "label": "guitar",
+    "confidence": 0.571125864982605
+  },
+  {
+    "frame": 509,
+    "time_seconds": 16.966666666666665,
+    "label": "guitar",
+    "confidence": 0.7437328100204468
+  },
+  {
+    "frame": 524,
+    "time_seconds": 17.466666666666665,
+    "label": "guitar",
+    "confidence": 0.8376933932304382
+  },
+  {
+    "frame": 539,
+    "time_seconds": 17.966666666666665,
+    "label": "guitar",
+    "confidence": 0.8203369975090027
+  },
+  {
+    "frame": 554,
+    "time_seconds": 18.466666666666665,
+    "label": "guitar",
+    "confidence": 0.49669256806373596
+  },
+  {
+    "frame": 569,
+    "time_seconds": 18.966666666666665,
+    "label": "piano",
+    "confidence": 0.5263726711273193
+  },
+  {
+    "frame": 584,
+    "time_seconds": 19.466666666666665,
+    "label": "guitar",
+    "confidence": 0.6862486600875854
+  },
+  {
+    "frame": 599,
+    "time_seconds": 19.966666666666665,
+    "label": "guitar",
+    "confidence": 0.7803623676300049
+  },
+  {
+    "frame": 614,
+    "time_seconds": 20.466666666666665,
+    "label": "guitar",
+    "confidence": 0.8697758316993713
+  },
+  {
+    "frame": 629,
+    "time_seconds": 20.966666666666665,
+    "label": "guitar",
+    "confidence": 0.8048030734062195
+  },
+  {
+    "frame": 644,
+    "time_seconds": 21.466666666666665,
+    "label": "guitar",
+    "confidence": 0.6232837438583374
+  },
+  {
+    "frame": 659,
+    "time_seconds": 21.966666666666665,
+    "label": "guitar",
+    "confidence": 0.7294958233833313
+  },
+  {
+    "frame": 674,
+    "time_seconds": 22.466666666666665,
+    "label": "guitar",
+    "confidence": 0.8794160485267639
+  },
+  {
+    "frame": 689,
+    "time_seconds": 22.966666666666665,
+    "label": "guitar",
+    "confidence": 0.8260326981544495
+  },
+  {
+    "frame": 704,
+    "time_seconds": 23.466666666666665,
+    "label": "guitar",
+    "confidence": 0.6235041618347168
+  },
+  {
+    "frame": 719,
+    "time_seconds": 23.966666666666665,
+    "label": "guitar",
+    "confidence": 0.6831280589103699
+  },
+  {
+    "frame": 734,
+    "time_seconds": 24.466666666666665,
+    "label": "guitar",
+    "confidence": 0.8175050616264343
+  },
+  {
+    "frame": 749,
+    "time_seconds": 24.966666666666665,
+    "label": "guitar",
+    "confidence": 0.8264014720916748
+  },
+  {
+    "frame": 764,
+    "time_seconds": 25.466666666666665,
+    "label": "piano",
+    "confidence": 0.5727801322937012
+  },
+  {
+    "frame": 779,
+    "time_seconds": 25.966666666666665,
+    "label": "piano",
+    "confidence": 0.9625549912452698
+  },
+  {
+    "frame": 794,
+    "time_seconds": 26.466666666666665,
+    "label": "piano",
+    "confidence": 0.978388249874115
+  },
+  {
+    "frame": 809,
+    "time_seconds": 26.966666666666665,
+    "label": "piano",
+    "confidence": 0.9321709275245667
+  },
+  {
+    "frame": 824,
+    "time_seconds": 27.466666666666665,
+    "label": "violin",
+    "confidence": 0.7042002081871033
+  },
+  {
+    "frame": 839,
+    "time_seconds": 27.966666666666665,
+    "label": "violin",
+    "confidence": 0.9942423701286316
+  },
+  {
+    "frame": 854,
+    "time_seconds": 28.466666666666665,
+    "label": "violin",
+    "confidence": 0.9999711513519287
+  },
+  {
+    "frame": 869,
+    "time_seconds": 28.966666666666665,
+    "label": "violin",
+    "confidence": 0.9983249306678772
+  },
+  {
+    "frame": 884,
+    "time_seconds": 29.466666666666665,
+    "label": "violin",
+    "confidence": 0.5975307822227478
+  },
+  {
+    "frame": 899,
+    "time_seconds": 29.966666666666665,
+    "label": "violin",
+    "confidence": 0.9857412576675415
+  },
+  {
+    "frame": 914,
+    "time_seconds": 30.466666666666665,
+    "label": "violin",
+    "confidence": 0.9949235320091248
+  },
+  {
+    "frame": 929,
+    "time_seconds": 30.966666666666665,
+    "label": "violin",
+    "confidence": 0.6289145350456238
+  },
+  {
+    "frame": 944,
+    "time_seconds": 31.466666666666665,
+    "label": "violin",
+    "confidence": 0.9396781921386719
+  },
+  {
+    "frame": 959,
+    "time_seconds": 31.966666666666665,
+    "label": "violin",
+    "confidence": 0.8348162770271301
+  },
+  {
+    "frame": 974,
+    "time_seconds": 32.46666666666667,
+    "label": "violin",
+    "confidence": 0.9106729030609131
+  },
+  {
+    "frame": 989,
+    "time_seconds": 32.96666666666667,
+    "label": "violin",
+    "confidence": 0.8802022933959961
+  },
+  {
+    "frame": 1004,
+    "time_seconds": 33.46666666666667,
+    "label": "violin",
+    "confidence": 0.8421362042427063
+  },
+  {
+    "frame": 1019,
+    "time_seconds": 33.96666666666667,
+    "label": "violin",
+    "confidence": 0.7901052832603455
+  },
+  {
+    "frame": 1034,
+    "time_seconds": 34.46666666666667,
+    "label": "violin",
+    "confidence": 0.7715822458267212
+  },
+  {
+    "frame": 1049,
+    "time_seconds": 34.96666666666667,
+    "label": "violin",
+    "confidence": 0.8098950386047363
+  },
+  {
+    "frame": 1064,
+    "time_seconds": 35.46666666666667,
+    "label": "violin",
+    "confidence": 0.6275711059570312
+  },
+  {
+    "frame": 1079,
+    "time_seconds": 35.96666666666667,
+    "label": "violin",
+    "confidence": 0.7673149108886719
+  },
+  {
+    "frame": 1094,
+    "time_seconds": 36.46666666666667,
+    "label": "violin",
+    "confidence": 0.9237546920776367
+  },
+  {
+    "frame": 1109,
+    "time_seconds": 36.96666666666667,
+    "label": "violin",
+    "confidence": 0.8499270081520081
+  },
+  {
+    "frame": 1124,
+    "time_seconds": 37.46666666666667,
+    "label": "violin",
+    "confidence": 0.6581481695175171
+  },
+  {
+    "frame": 1139,
+    "time_seconds": 37.96666666666667,
+    "label": "violin",
+    "confidence": 0.6945781111717224
+  },
+  {
+    "frame": 1154,
+    "time_seconds": 38.46666666666667,
+    "label": "guitar",
+    "confidence": 0.7831926941871643
+  },
+  {
+    "frame": 1169,
+    "time_seconds": 38.96666666666667,
+    "label": "violin",
+    "confidence": 0.6902331113815308
+  },
+  {
+    "frame": 1184,
+    "time_seconds": 39.46666666666667,
+    "label": "guitar",
+    "confidence": 0.8749045133590698
+  },
+  {
+    "frame": 1199,
+    "time_seconds": 39.96666666666667,
+    "label": "violin",
+    "confidence": 0.895479679107666
+  },
+  {
+    "frame": 1214,
+    "time_seconds": 40.46666666666667,
+    "label": "violin",
+    "confidence": 0.8619679808616638
+  },
+  {
+    "frame": 1229,
+    "time_seconds": 40.96666666666667,
+    "label": "violin",
+    "confidence": 0.8412966728210449
+  },
+  {
+    "frame": 1244,
+    "time_seconds": 41.46666666666667,
+    "label": "guitar",
+    "confidence": 0.7811766862869263
+  },
+  {
+    "frame": 1259,
+    "time_seconds": 41.96666666666667,
+    "label": "guitar",
+    "confidence": 0.5021761655807495
+  },
+  {
+    "frame": 1274,
+    "time_seconds": 42.46666666666667,
+    "label": "guitar",
+    "confidence": 0.8719814419746399
+  },
+  {
+    "frame": 1289,
+    "time_seconds": 42.96666666666667,
+    "label": "guitar",
+    "confidence": 0.6657280325889587
+  },
+  {
+    "frame": 1304,
+    "time_seconds": 43.46666666666667,
+    "label": "guitar",
+    "confidence": 0.6654741764068604
+  },
+  {
+    "frame": 1319,
+    "time_seconds": 43.96666666666667,
+    "label": "violin",
+    "confidence": 0.8556843996047974
+  },
+  {
+    "frame": 1334,
+    "time_seconds": 44.46666666666667,
+    "label": "guitar",
+    "confidence": 0.5149272084236145
+  },
+  {
+    "frame": 1349,
+    "time_seconds": 44.96666666666667,
+    "label": "violin",
+    "confidence": 0.6781461834907532
+  },
+  {
+    "frame": 1364,
+    "time_seconds": 45.46666666666667,
+    "label": "guitar",
+    "confidence": 0.6764835119247437
+  },
+  {
+    "frame": 1379,
+    "time_seconds": 45.96666666666667,
+    "label": "violin",
+    "confidence": 0.6837831139564514
+  },
+  {
+    "frame": 1394,
+    "time_seconds": 46.46666666666667,
+    "label": "violin",
+    "confidence": 0.5125239491462708
+  },
+  {
+    "frame": 1409,
+    "time_seconds": 46.96666666666667,
+    "label": "violin",
+    "confidence": 0.7363229393959045
+  },
+  {
+    "frame": 1424,
+    "time_seconds": 47.46666666666667,
+    "label": "guitar",
+    "confidence": 0.5858863592147827
+  },
+  {
+    "frame": 1439,
+    "time_seconds": 47.96666666666667,
+    "label": "guitar",
+    "confidence": 0.7709786891937256
+  },
+  {
+    "frame": 1454,
+    "time_seconds": 48.46666666666667,
+    "label": "guitar",
+    "confidence": 0.918541431427002
+  },
+  {
+    "frame": 1469,
+    "time_seconds": 48.96666666666667,
+    "label": "guitar",
+    "confidence": 0.9170595407485962
+  },
+  {
+    "frame": 1484,
+    "time_seconds": 49.46666666666667,
+    "label": "guitar",
+    "confidence": 0.9461883902549744
+  },
+  {
+    "frame": 1499,
+    "time_seconds": 49.96666666666667,
+    "label": "guitar",
+    "confidence": 0.9630581140518188
+  },
+  {
+    "frame": 1514,
+    "time_seconds": 50.46666666666667,
+    "label": "guitar",
+    "confidence": 0.9430059194564819
+  },
+  {
+    "frame": 1529,
+    "time_seconds": 50.96666666666667,
+    "label": "guitar",
+    "confidence": 0.9429375529289246
+  },
+  {
+    "frame": 1544,
+    "time_seconds": 51.46666666666667,
+    "label": "guitar",
+    "confidence": 0.9412707686424255
+  }
+]

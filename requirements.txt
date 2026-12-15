@@ -1,9 +1,10 @@
->pip list --not-required --format=freeze
-torch==2.8.0
-torchvision==0.23.0
-mediapipe==0.10.21
-opencv-python5.0.0.93
+numpy==1.26.4
 pandas==2.3.3
+torch==2.15.0
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
 pytubefix==11.2.1
-viser==1.1.0
-# Python 3.9
+tqdm==4.70.1
+matplotlib==3.11.2
+viser==1.1.1
+# Python 3.12.16

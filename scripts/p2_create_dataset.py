@@ -108,6 +108,10 @@ def build_dataset():
 
         train_paths, val_paths = split_video_paths(paths, rng)
 
+        print(f"\n[{class_dir.name}] 검증 영상:")
+        for path in val_paths:
+            print(" ", path.name)
+
         print(f"\nClass: {class_dir.name}")
         print(f"  Train videos: {len(train_paths)}")
         print(f"  Val videos:   {len(val_paths)}")

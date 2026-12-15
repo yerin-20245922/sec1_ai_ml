@@ -23,7 +23,7 @@ MODEL_PATH = ROOT / "checkpoints" / "best_mlp.pth"
 LABEL_PATH = ROOT / "data" / "dataset" / "labels.json"
 
 # Change this to the keypoint file you want to test
-INPUT_PATH = ROOT / "data" / "test_keypoints" / "forehand" / "Fonseca_side_view_practice_session.npz"
+INPUT_PATH = ROOT / "data" / "raw_keypoints" / "guitar" / "SPYAIR_UZ(유지)___사무라이하트_기타_솔로_부산국제록페스티벌.npz"
 
 SEQ_LENGTH = 30
 STRIDE = 15
